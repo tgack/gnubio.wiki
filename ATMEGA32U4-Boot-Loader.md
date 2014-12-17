@@ -1,22 +1,27 @@
-* Memory Usage
-> 0x0000 ... 0x0003 Reset Vector
-> 0x0090 ... 0x0093 TWI Interrupt vector
+* **Memory Usage**<br/>
+> 0x0000 ... 0x0003 Reset Vector<br/>
+> 0x0090 ... 0x0093 TWI Interrupt vector<br/>
+> 0x3700 ... 0x37FF Extended .text segment, 2 pages, (Byte Address = 0x6E00)
+> 0x3800 ... 0x3FFF Bootloader .text segmement, (Byte Addres = 0x7000)
 
-* Fuses
-> BODLEVEL: 2V6
-> HWBE: NO
-> OCDEN: NO
-> JTAGEN: YES
-> SPIEN: YES
-> WDTON: NO
-> EESAVE: NO
-> BOOTSZ: 2048W_3800
-> BOOTRST: NO
-> CKDIV8: NO
-> DCOUT: NO
-> SUT_CKSEL: EXTOSC_8MHZ_XX_16KCK_65MS
+* **Fuses**<br/>
+> BODLEVEL: 2V6<br/>
+> HWBE: NO<br/>
+> OCDEN: NO<br/>
+> JTAGEN: YES<br/>
+> SPIEN: YES<br/>
+> WDTON: NO<br/>
+> EESAVE: NO<br/>
+> BOOTSZ: 2048W_3800<br/>
+> BOOTRST: NO<br/>
+> CKDIV8: NO<br/>
+> DCOUT: NO<br/>
+> SUT_CKSEL: EXTOSC_8MHZ_XX_16KCK_65MS<br/>
 
-* Fuse Registers
-> EXTENDED: 0xFB
-> HIGH: 0X99
-> LOW: 0xFF
+
+* **Fuse Registers**<br/>
+> EXTENDED: 0xFB<br/>
+> HIGH: 0X99<br/>
+> LOW: 0xFF<br/>
+
+
