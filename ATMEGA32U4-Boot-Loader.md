@@ -1,8 +1,8 @@
 * **Toolchain**<br/>
 > avr-gcc: Version 4.5.3<br/>
-> avr-ld: Version 2.20.1.20100303
-> avr-as: Version 2.20.1.20100303
-> avr-objcopy: Version 2.20.1.20100303
+> avr-ld: Version 2.20.1.20100303<br/>
+> avr-as: Version 2.20.1.20100303<br/>
+> avr-objcopy: Version 2.20.1.20100303<br/>
 > make: Version 3.81<br/>
 
 * **Flash Memory Usage**<br/>
