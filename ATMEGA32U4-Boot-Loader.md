@@ -1,4 +1,4 @@
-[Home](/)
+[Home](wiki/)
 
 * **Toolchain**<br/>
 > avr-gcc: Version 4.5.3<br/>
