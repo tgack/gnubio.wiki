@@ -8,8 +8,8 @@
 > None<br/>
 
 * **EEPROM**<br/>
-0x03FC ... 0x03FD Application Reset Interrupt Vector<br/>
-0x03FE ... 0x03FF TWI Interrupt Vector<br/>
+> 0x03FC ... 0x03FD Application Reset Interrupt Vector<br/>
+> 0x03FE ... 0x03FF TWI Interrupt Vector<br/>
 
 * **Fuses**<br/>
 > BODLEVEL: 2V6<br/>
