@@ -1,8 +1,15 @@
-* **Memory Usage**<br/>
+* **Flash Memory Usage**<br/>
 > 0x0000 ... 0x0003 Reset Vector<br/>
 > 0x0090 ... 0x0093 TWI Interrupt vector<br/>
 > 0x3700 ... 0x37FF Extended .text segment, 2 pages, (Byte Address = 0x6E00)
 > 0x3800 ... 0x3FFF Bootloader .text segmement, (Byte Addres = 0x7000)
+
+* **RAM Memory Usage**
+> None
+
+* **EEPROM**
+0x03FC ... 0x03FD Application Reset Interrupt Vector
+0x03FE ... 0x03FF TWI Interrupt Vector
 
 * **Fuses**<br/>
 > BODLEVEL: 2V6<br/>
