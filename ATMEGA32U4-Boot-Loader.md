@@ -1,0 +1,22 @@
+* Memory Usage
+> 0x0000 ... 0x0003 Reset Vector
+> 0x0090 ... 0x0093 TWI Interrupt vector
+
+* Fuses
+> BODLEVEL: 2V6
+> HWBE: NO
+> OCDEN: NO
+> JTAGEN: YES
+> SPIEN: YES
+> WDTON: NO
+> EESAVE: NO
+> BOOTSZ: 2048W_3800
+> BOOTRST: NO
+> CKDIV8: NO
+> DCOUT: NO
+> SUT_CKSEL: EXTOSC_8MHZ_XX_16KCK_65MS
+
+* Fuse Registers
+> EXTENDED: 0xFB
+> HIGH: 0X99
+> LOW: 0xFF
